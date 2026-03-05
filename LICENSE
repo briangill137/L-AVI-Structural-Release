@@ -1,0 +1,61 @@
+L-AVI STRUCTURAL RESEARCH LICENSE
+Version 1.0
+Copyright (c) 2026 Brian Gill
+All Rights Reserved.
+
+1. PURPOSE
+
+This repository contains a structural demonstration of the L-AVI
+(Lunar Adaptive Vision Intelligence) architecture for academic,
+educational, and non-commercial research viewing purposes only.
+
+This is NOT a full implementation of the proprietary system.
+
+2. PERMITTED USE
+
+You are permitted to:
+
+- View and study the source code.
+- Use the code for private, non-commercial academic reference.
+- Cite the work in academic publications.
+
+3. STRICTLY PROHIBITED
+
+Without explicit written permission from the copyright holder, you may NOT:
+
+- Use this code for commercial purposes.
+- Deploy this code in production systems.
+- Redistribute this code in original or modified form.
+- Create derivative works based on this code.
+- Reverse engineer this repository to replicate proprietary methods.
+- Train models derived from this architecture for release.
+- Sell, sublicense, or publish modified variants.
+
+4. NO IMPLIED RIGHTS
+
+No patent rights, trademark rights, or other intellectual property
+rights are granted under this license.
+
+All proprietary optimization strategies, training pipelines,
+datasets, and full system implementations remain confidential
+and are not part of this release.
+
+5. NO WARRANTY
+
+This software is provided "AS IS", without warranty of any kind,
+express or implied, including but not limited to fitness for a
+particular purpose and non-infringement.
+
+6. TERMINATION
+
+Any violation of these terms automatically terminates your right
+to use this software.
+
+7. CONTACT
+
+For licensing inquiries, collaboration, or commercial rights:
+
+Email: brian.gill@bgcode.tech
+GitHub: https://github.com/briangill137
+
+By accessing or using this repository, you agree to these terms.
